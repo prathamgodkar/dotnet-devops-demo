@@ -3,7 +3,7 @@ kind: Deployment
 metadata:
   name: devops-demo-api
 spec:
-  replicas: 1
+  replicas: 3
   selector:
     matchLabels:
       app: devops-demo-api
