@@ -1,0 +1,14 @@
+replicaCount: 3
+
+image:
+  repository: localhost/dotnet-devops-demo
+  tag: v1
+  pullPolicy: Never
+
+service:
+  type: NodePort
+  port: 8080
+  targetPort: 8080
+
+route:
+  enabled: false
