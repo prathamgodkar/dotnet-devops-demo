@@ -8,7 +8,7 @@ public class WeatherForecastController : ControllerBase
 {
     private static readonly string[] Summaries =
     [
-        "Freezing", "Bracing", "Chilly", "Cool", "Mild", "Warm", "Balmy", "Hot", "Sweltering", "Scorching"
+        "Mumbai-Freezing", "Mumbai-Bracing", "Mumbai-Chilly", "Cool-v2", "Mild-v2", "Warm-v2", "Balmy-v2", "Hot-v2", "Sweltering-v2", "Scorching-v2"
     ];
 
     [HttpGet(Name = "GetWeatherForecast")]
