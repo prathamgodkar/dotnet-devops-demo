@@ -6,10 +6,10 @@ namespace DevOpsDemo.Api.Controllers;
 [Route("[controller]")]
 public class WeatherForecastController : ControllerBase
 {
-    private static readonly string[] Summaries =
-    [
-        "Mumbai-Freezing", "Mumbai-Bracing", "Mumbai-Chilly", "Cool-v2", "Mild-v2", "Warm-v2", "Balmy-v2", "Hot-v2", "Sweltering-v2", "Scorching-v2"
-    ];
+    private static readonly string[] Summaries = new[]
+    {
+        "Option-C-Verified", "Bracing", "Chilly", "Cool", "Mild", "Warm", "Balmy", "Hot", "Sweltering", "Scorching"
+    };
 
     [HttpGet(Name = "GetWeatherForecast")]
     public IEnumerable<WeatherForecast> Get()
