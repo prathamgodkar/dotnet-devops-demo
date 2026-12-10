@@ -5,14 +5,14 @@ var builder = WebApplication.CreateBuilder(args);
 builder.Services.AddControllers();
 // Learn more about configuring OpenAPI at https://aka.ms/aspnet/openapi
 builder.Services.AddOpenApi();
-builder.Services.AddSwaggerGen();
 
 var app = builder.Build();
 
-app.UseSwagger();
+app.MapOpenApi();
+
 app.UseSwaggerUI(options =>
 {
-    options.SwaggerEndpoint("/swagger/v1/swagger.json", "DevOpsDemo.Api v1");
+    options.SwaggerEndpoint("/openapi/v1.json", "DevOpsDemo.Api v1");
     options.RoutePrefix = "swagger"; // Accessible at https://<openshift-route>/swagger
 });
 
