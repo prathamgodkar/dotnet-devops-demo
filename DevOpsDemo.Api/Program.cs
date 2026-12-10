@@ -38,4 +38,11 @@ app.MapGet("/healthz", () => Results.Ok(new
 }))
 .WithName("HealthCheck");
 
+app.MapGet("/v2/preview", () => Results.Ok(new
+{
+    version = "2.0.0-alpha",
+    feature = "Experimental v2 analytics"
+}))
+.WithName("GetV2Preview");
+
 app.Run();
