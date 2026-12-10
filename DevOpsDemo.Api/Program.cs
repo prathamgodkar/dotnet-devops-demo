@@ -38,6 +38,12 @@ app.MapGet("/healthz", () => Results.Ok(new
 }))
 .WithName("HealthCheck");
 
+app.MapGet("/version", () => Results.Ok(new
+{
+    service = "DevOpsDemo.Api",
+    release = "1.0.1"
+}))
+.WithName("GetVersion");
 app.MapGet("/v2/preview", () => Results.Ok(new
 {
     version = "2.0.0-alpha",
