@@ -1,0 +1,27 @@
+replicaCount: 1
+
+image:
+  repository: ghcr.io/prathamgodkar/dotnet-devops-demo
+  pullPolicy: IfNotPresent
+
+service:
+  type: ClusterIP
+  port: 8080
+
+route:
+  enabled: true
+  host: "" # OpenShift auto-generates unique hostname: devops-demo-uat-prathamgodkar-dev.apps...
+  tls:
+    termination: edge
+    insecureEdgeTerminationPolicy: Redirect
+
+env:
+  ASPNETCORE_ENVIRONMENT: "UAT"
+
+resources:
+  requests:
+    cpu: 50m
+    memory: 128Mi
+  limits:
+    cpu: 250m
+    memory: 256Mi
